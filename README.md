@@ -44,6 +44,9 @@ This project was my first hands-on application of pandas after completing CS50's
 - Working with multi-value string columns using `.str.split()` and `.explode()`
 - The importance of actually looking at output rather than trusting it blindly — both data quality issues in this project were found by inspecting results rather than assuming correctness
 
+## Part of a Larger Journey
+
+This is one of several practice projects building toward a larger goal: a data pipeline examining livestock disease surveillance data across Africa, built in tribute to my father's work as a veterinary epidemiologist who contributed to the global eradication of rinderpest.
 
 
 *Built as part of a self-directed transition from web development to data engineering, June 2026.*
